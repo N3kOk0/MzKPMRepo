@@ -11,8 +11,8 @@ MaoziMGT's Kindle Package Manager (KPM) repository.
 
 ## Packages
 
-- **ncmdownloaderkindle** — NetEase Music Downloader 1.17.0 (`kindlehf`)
+- **ncmdownloader** — NetEase Music Downloader 1.17.0 (`kindlehf`)
 
 ```sh
-;kpm install ncmdownloaderkindle
+;kpm install ncmdownloader
 ```
