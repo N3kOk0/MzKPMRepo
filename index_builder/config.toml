@@ -2,4 +2,4 @@
 # URL
 ###
 show_url = true # Whether we should show a `;kpm add-repo` command with the URL
-url = "https://raw.githubusercontent.com/N3kOk0/MzKPMRepo/main/manifest.json" # The URL to this repository
+url = "https://n3kok0.github.io/MzKPMRepo/manifest.json" # The URL to this repository
