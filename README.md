@@ -5,7 +5,7 @@ MaoziMGT's Kindle Package Manager (KPM) repository.
 ## Add repository
 
 ```sh
-;kpm add-repo https://n3kok0.github.io/MzKPMRepo/manifest.json
+;kpm add-repo https://raw.githubusercontent.com/N3kOk0/MzKPMRepo/main/manifest.json
 ;kpm update
 ```
 
