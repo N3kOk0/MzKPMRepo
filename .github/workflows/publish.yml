@@ -36,6 +36,10 @@ jobs:
         with:
           lfs: true
           submodules: recursive
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+        with:
+          enablement: true
       - name: Build repository index
         run: |
           pip install -r index_builder/requirements.txt
