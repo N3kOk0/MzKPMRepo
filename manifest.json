@@ -1,0 +1,21 @@
+{
+  "manifest_version": 2,
+  "id": "n3kok0",
+  "name": "MzKPMRepo",
+  "description": "MaoziMGT's KPM Repo",
+  "packages": {
+    "ncmdownloaderkindle": {
+      "name": "NetEase Music Downloader",
+      "author": "n3kok0",
+      "description": "Kindle 上的网易云音乐下载器（GTK2 原生界面，数字键盘输入歌单 ID，点击输入框弹出键盘）",
+      "artifacts": [
+        {
+          "url": "packages/ncmdownloaderkindle/artifacts/ncmdownloaderkindle_1.17.0_kindlehf.kpkg",
+          "version": [1, 17, 0],
+          "dependencies": [],
+          "supported_platforms": ["kindlehf"]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover">
+    <title>MzKPMRepo</title>
+    <style>
+        html, body
+        {
+            padding: 0;
+            margin: 0;
+        }
+
+        body
+        {
+            background-color: #1A1A1A;
+            color: #FFF;
+            font-family: sans-serif;
+            padding: 0 1em;
+            padding-top: 0;
+        }
+
+        #title, #description
+        {
+            padding: 0;
+            margin: 0em;
+        }
+
+        #title
+        {
+            font-size: 2em;
+            margin: 0.5em 0;
+        }
+
+        #description
+        {
+            margin-top: 0 !important;
+        }
+
+        #title
+        {
+            margin-bottom: 0 !important;
+        }
+
+        code
+        {
+            font-family: "JetBrains Mono", "Fira Code", "SF Mono", Consolas, monospace;
+            background-color: #171717 !important;
+            padding: 0.25em 0.6em;
+            border-radius: 4px;
+            font-size: 0.88em;
+            font-weight: 400;
+            letter-spacing: -0.01em;
+            border: 1px solid #333333;
+        }
+
+        .package, .box
+        {
+            border: 1px solid #333333;
+            background-color: #252525;
+            padding: 0.5em 1em;
+            margin: 1.5em;
+        }
+
+        .package > p
+        {
+            margin: 0;
+        }
+
+        .package_name
+        {
+            font-size: 1.25em;
+        }
+
+        .package_author
+        {
+            color: #939393;
+            font-size: 0.75em;
+            margin-left: 0.5em;
+        }
+
+        .package_description
+        {
+            font-size: 0.9em;
+            margin-top: 0.5em !important;
+        }
+
+        .package_install_command, .repo_add_command
+        {
+            display: block;
+            margin-top: 0.5em !important;
+        }
+    </style>
+</head>
+<body>
+    <div id="top_bar">
+        <p id="title">MzKPMRepo</p>
+        <p id="description">MaoziMGT&#39;s KPM Repo</p>
+        
+            <code class="repo_add_command">
+                ;kpm add-repo https://n3kok0.github.io/MzKPMRepo/manifest.json
+            </code>
+        
+    </div>
+
+    
+        <h2>Packages</h2>
+        
+            <div class="package">
+                <p class="package_name">NetEase Music Downloader</p>
+                <p class="package_author">By: n3kok0</p>
+                <p class="package_description">Kindle 上的网易云音乐下载器（GTK2 原生界面，数字键盘输入歌单 ID，点击输入框弹出键盘）</p>
+                <code class="package_install_command">
+                    ;kpm install ncmdownloaderkindle
+                </code>
+            </div>
+        
+    
+</body>
+</html>
