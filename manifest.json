@@ -42,13 +42,13 @@
         }
       ]
     },
-    "gtkqq": {
+    "qq": {
       "name": "GtkQQ",
       "author": "n3kok0",
       "description": "Kindle 上的原生 QQ 客户端（GTK2 + GtkMzTheme：扫码登录、文字消息收发）",
       "artifacts": [
         {
-          "url": "packages/gtkqq/artifacts/gtkqq_0.1.0_kindlehf.kpkg",
+          "url": "packages/qq/artifacts/qq_0.1.0_kindlehf.kpkg",
           "version": [
             0,
             1,
