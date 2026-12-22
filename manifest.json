@@ -45,14 +45,14 @@
     "qq": {
       "name": "GtkQQ",
       "author": "n3kok0",
-      "description": "Kindle 上的原生 QQ 客户端（GTK2 + GtkMzTheme：扫码登录、文字消息收发）",
+      "description": "Kindle 上的原生 QQ 客户端（GTK2 + GtkMzTheme：扫码登录、文字消息收发、未读与新消息提醒）",
       "artifacts": [
         {
-          "url": "packages/qq/artifacts/qq_0.1.2_kindlehf.kpkg",
+          "url": "packages/qq/artifacts/qq_0.1.3_kindlehf.kpkg",
           "version": [
             0,
             1,
-            2
+            3
           ],
           "dependencies": [],
           "supported_platforms": [
