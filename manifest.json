@@ -10,11 +10,11 @@
       "description": "Kindle 上的第三方酷安客户端（GTK2 原生界面：信息流、评论、搜索、发动态）",
       "artifacts": [
         {
-          "url": "packages/coolapk/artifacts/coolapk_0.4.5-5_kindlehf.kpkg",
+          "url": "packages/coolapk/artifacts/coolapk_0.4.6_kindlehf.kpkg",
           "version": [
             0,
             4,
-            5
+            6
           ],
           "dependencies": [],
           "supported_platforms": [
