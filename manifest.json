@@ -29,7 +29,7 @@
       "description": "Kindle 上的 JM 客户端（GTK2 + GtkMzTheme：搜索/最新/周榜找本子，详情页多选章节或整本下载，队列取消/重试，账号/Cookie 登录，本地 CBZ 管理）",
       "artifacts": [
         {
-          "url": "packages/jm/artifacts/jm_0.2.3_kindlehf.kpkg",
+          "url": "packages/jm/artifacts/jm_0.2.4_kindlehf.kpkg",
           "version": [
             0,
             2,
@@ -40,7 +40,8 @@
             "kindlehf"
           ]
         }
-      ]
+      ],
+      "version": "0.2.4"
     },
     "ncmdownloader": {
       "name": "NetEase Music Downloader",
