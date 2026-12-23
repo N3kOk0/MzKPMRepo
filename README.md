@@ -17,7 +17,7 @@ KPM 的 Kindle 搜索框会丢弃带 `.` 的参数，`;kpm add-repo <URL>` 无�
 
 - **coolapk** — Coolapk 0.4.3 (`kindlehf`)
 - **ncmdownloader** — NetEase Music Downloader 1.17.0 (`kindlehf`)
-- **qq** — GtkQQ 0.1.5（扫码登录 + 文字消息收发 + 聊天记录分页/日期分隔 + 未读持久化 + 发送失败重发）(`kindlehf`)
+- **qq** — GtkQQ 0.1.6（扫码登录 + 文字消息收发 + 聊天分页/日期分隔/未读持久化/失败重发 + 好友群组列表切页修复与失败重试）(`kindlehf`)
 
 ```sh
 ;kpm install coolapk
