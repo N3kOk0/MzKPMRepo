@@ -26,14 +26,14 @@
     "jm": {
       "name": "JM",
       "author": "n3kok0",
-      "description": "Kindle 上的 JM 下载客户端（GTK2 + GtkMzTheme：输入车号/链接查看详情，按章节下载，图片还原后打包 CBZ）",
+      "description": "Kindle 上的 JM 客户端（GTK2 + GtkMzTheme：搜索/最新/周榜发现本子，查看详情按章节下载，图片还原后打包 CBZ）",
       "artifacts": [
         {
-          "url": "packages/jm/artifacts/jm_0.1.3_kindlehf.kpkg",
+          "url": "packages/jm/artifacts/jm_0.2.0_kindlehf.kpkg",
           "version": [
             0,
-            1,
-            3
+            2,
+            0
           ],
           "dependencies": [],
           "supported_platforms": [
