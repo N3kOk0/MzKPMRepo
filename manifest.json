@@ -82,16 +82,16 @@
       ]
     },
     "pwsh": {
-      "name": "PowerShell 7.6.6",
+      "name": "PowerShell 7.6.11",
       "author": "n3kok0",
-      "description": "Kindle 上的 PowerShell 7.6.6（内嵌 kindlehf .NET 10.0.17 运行时：armv7 硬浮点 / glibc 2.20 / 32 位 time_t；libpsl-native 用 kindlehf g++ 重编）",
+      "description": "Kindle 上的 PowerShell 7.6.11（内嵌 kindlehf .NET 10.0.17 运行时：armv7 硬浮点 / glibc 2.20 / 32 位 time_t；libpsl-native 用 kindlehf g++ 重编；安装后在 /usr/bin/pwsh 创建符号链接）",
       "artifacts": [
         {
-          "url": "packages/pwsh/artifacts/pwsh_7.6.6_kindlehf.kpkg",
+          "url": "packages/pwsh/artifacts/pwsh_7.6.11_kindlehf.kpkg",
           "version": [
             7,
             6,
-            6
+            11
           ],
           "dependencies": [],
           "supported_platforms": [
