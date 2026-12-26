@@ -23,6 +23,25 @@
         }
       ]
     },
+    "dotnet10": {
+      "name": "dotNET 10 Runtime",
+      "author": "n3kok0",
+      "description": "Kindle 上的 .NET 10.0.17 运行时（kindlehf：armv7 硬浮点 / glibc 2.20 / 32 位 time_t；含 dotnet 命令行、hostfxr 与 Microsoft.NETCore.App 10.0.17）",
+      "artifacts": [
+        {
+          "url": "packages/dotnet10/artifacts/dotnet10_10.0.17_kindlehf.kpkg",
+          "version": [
+            10,
+            0,
+            17
+          ],
+          "dependencies": [],
+          "supported_platforms": [
+            "kindlehf"
+          ]
+        }
+      ]
+    },
     "jm": {
       "name": "JM",
       "author": "n3kok0",
@@ -54,6 +73,25 @@
             1,
             17,
             0
+          ],
+          "dependencies": [],
+          "supported_platforms": [
+            "kindlehf"
+          ]
+        }
+      ]
+    },
+    "pwsh": {
+      "name": "PowerShell 7.6.6",
+      "author": "n3kok0",
+      "description": "Kindle 上的 PowerShell 7.6.6（内嵌 kindlehf .NET 10.0.17 运行时：armv7 硬浮点 / glibc 2.20 / 32 位 time_t；libpsl-native 用 kindlehf g++ 重编）",
+      "artifacts": [
+        {
+          "url": "packages/pwsh/artifacts/pwsh_7.6.6_kindlehf.kpkg",
+          "version": [
+            7,
+            6,
+            6
           ],
           "dependencies": [],
           "supported_platforms": [
