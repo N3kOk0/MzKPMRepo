@@ -22,6 +22,7 @@ KPM 的 Kindle 搜索框会丢弃带 `.` 的参数，`;kpm add-repo <URL>` 无�
 - **pwsh** — PowerShell 7.7.1（基于 kindlehf .NET 11.0.1 运行时，随包 OpenSSL 3.0.18，`libpsl-native.so` 以 kindlehf g++ 重编；安装后在 rootfs 创建真实的 `/usr/bin/pwsh` 包装脚本，兼容 KOReader 等程序的 `access(X_OK)` 检查；KUAL 菜单提供版本信息/演示/自检）(`kindlehf`)
 - **pwsh76** — PowerShell 7.6.11 独立包（内嵌 kindlehf .NET 10.0.17 运行时，与 pwsh 7.7 共存；安装后在 rootfs 创建真实的 `/usr/bin/pwsh76` 包装脚本）(`kindlehf`)
 - **qq** — GtkQQ 0.1.6（扫码登录 + 文字消息收发 + 聊天分页/日期分隔/未读持久化/失败重发 + 好友群组列表切页修复与失败重试）(`kindlehf`)
+- **starship** — Starship 1.28.1 提示符（kindlehf：armv7 硬浮点 / glibc 2.20 / 32 位 time_t；安装后在 rootfs 创建真实 `/usr/bin/starship` 包装脚本，兼容 KOReader 等程序的 `access(X_OK)` 检查；KUAL 菜单提供版本/演示/自检；支持 PowerShell 与 bash hook）(`kindlehf`)
 
 ```sh
 ;kpm install coolapk
@@ -31,4 +32,5 @@ KPM 的 Kindle 搜索框会丢弃带 `.` 的参数，`;kpm add-repo <URL>` 无�
 ;kpm install pwsh
 ;kpm install pwsh76
 ;kpm install qq
+;kpm install starship
 ```
