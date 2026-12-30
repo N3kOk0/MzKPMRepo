@@ -64,10 +64,10 @@
     "jm": {
       "name": "JM",
       "author": "n3kok0",
-      "description": "Kindle 上的 JM 客户端（GTK2 + GtkMzTheme：搜索/最新/周榜/分类/随机推荐找本子，分类可排序，详情页多选章节或整本下载，队列取消/重试，账号/Cookie 登录，本地 CBZ 管理）",
+      "description": "Kindle 上的 JM 客户端（GTK2 + GtkMzTheme：搜索/最新/周榜/分类/随机推荐找本子，分类与搜索可排序，详情页多选章节或整本下载，队列取消/重试，账号/Cookie 登录，本地 CBZ 管理）",
       "artifacts": [
         {
-          "url": "packages/jm/artifacts/jm_0.4.0_kindlehf.kpkg",
+          "url": "packages/jm/artifacts/jm_0.5.0_kindlehf.kpkg",
           "version": [
             0,
             2,
@@ -79,7 +79,7 @@
           ]
         }
       ],
-      "version": "0.4.0"
+      "version": "0.5.0"
     },
     "ncmdownloader": {
       "name": "NetEase Music Downloader",
