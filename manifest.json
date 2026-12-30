@@ -103,7 +103,7 @@
     "pwsh": {
       "name": "PowerShell 7.7.1",
       "author": "n3kok0",
-      "description": "Kindle 上的 PowerShell 7.7.1（基于 kindlehf .NET 11.0.1 运行时：armv7 硬浮点 / glibc 2.20 / 32 位 time_t；随包 OpenSSL 3.0.18，libpsl-native 用 kindlehf g++ 重编；安装后在 /usr/bin/pwsh 创建符号链接）",
+      "description": "Kindle 上的 PowerShell 7.7.1（基于 kindlehf .NET 11.0.1 运行时：armv7 硬浮点 / glibc 2.20 / 32 位 time_t；随包 OpenSSL 3.0.18，libpsl-native 用 kindlehf g++ 重编；安装后在 rootfs 创建 /usr/bin/pwsh 包装脚本；默认 profile.ps1 将 XDG_CONFIG_HOME/XDG_DATA_HOME/XDG_CACHE_HOME 指向持久化 /mnt/us/extensions/pwsh 下）",
       "artifacts": [
         {
           "url": "packages/pwsh/artifacts/pwsh_7.7.1_kindlehf.kpkg",
