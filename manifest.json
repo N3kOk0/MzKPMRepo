@@ -61,6 +61,25 @@
         }
       ]
     },
+    "fastfetch": {
+      "name": "Fastfetch 2.73.1",
+      "author": "n3kok0",
+      "description": "Kindle 上的 Fastfetch 2.73.1 系统信息展示工具（kindlehf：armv7 硬浮点 / glibc 2.20 / 32 位 time_t；安装后在 rootfs 创建 /usr/bin/fastfetch 包装脚本，KUAL 入口 /mnt/us/extensions/fastfetch）",
+      "artifacts": [
+        {
+          "url": "packages/fastfetch/artifacts/fastfetch_2.73.1_kindlehf.kpkg",
+          "version": [
+            2,
+            73,
+            1
+          ],
+          "dependencies": [],
+          "supported_platforms": [
+            "kindlehf"
+          ]
+        }
+      ]
+    },
     "jm": {
       "name": "JM",
       "author": "n3kok0",
