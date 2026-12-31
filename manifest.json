@@ -80,6 +80,25 @@
         }
       ]
     },
+    "git": {
+      "name": "Git 2.56.1",
+      "author": "n3kok0",
+      "description": "Kindle 上的 Git 2.56.1（kindlehf：armv7 硬浮点 / glibc 2.20 / 32 位 time_t；交叉编译；内附 libcurl 8.24.0 + OpenSSL 3.0.18 与 Mozilla 公共 CA 证书包，支持 HTTPS；在 rootfs 创建真实 /usr/bin/git 包装脚本；KUAL 菜单提供版本信息/自检）",
+      "artifacts": [
+        {
+          "url": "packages/git/artifacts/git_2.56.1_kindlehf.kpkg",
+          "version": [
+            2,
+            56,
+            1
+          ],
+          "dependencies": [],
+          "supported_platforms": [
+            "kindlehf"
+          ]
+        }
+      ]
+    },
     "jm": {
       "name": "JM",
       "author": "n3kok0",
