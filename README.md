@@ -25,6 +25,7 @@ KPM 的 Kindle 搜索框会丢弃带 `.` 的参数，`;kpm add-repo <URL>` 无�
 - **pwsh76** — PowerShell 7.6.11 独立包（内嵌 kindlehf .NET 10.0.17 运行时，与 pwsh 7.7 共存；安装后在 rootfs 创建真实的 `/usr/bin/pwsh76` 包装脚本）(`kindlehf`)
 - **qq** — GtkQQ 0.1.6（扫码登录 + 文字消息收发 + 聊天分页/日期分隔/未读持久化/失败重发 + 好友群组列表切页修复与失败重试）(`kindlehf`)
 - **starship** — Starship 1.28.1 提示符（kindlehf：armv7 硬浮点 / glibc 2.20 / 32 位 time_t；安装后在 rootfs 创建真实 `/usr/bin/starship` 包装脚本，兼容 KOReader 等程序的 `access(X_OK)` 检查；KUAL 菜单提供版本/演示/自检；支持 PowerShell 与 bash hook）(`kindlehf`)
+- **wine** — Wine 11.0（kindlehf：armv7 硬浮点 / glibc 2.20 / 32 位 time_t；armhf Unix 侧 + armv7 Windows PE 侧交叉编译；在 Kindle X11 上运行 32 位 Windows 控制台/GUI 程序；winex11.so 已打 WM_NAME 回退补丁，窗口用 KIWI 命名可直接到前台全屏；WINEPREFIX 建在 tmpfs /mnt/kfxcache/wineprefix；`kpm launch wine` 启动内置 GUI 演示）(`kindlehf`)
 
 ```sh
 ;kpm install coolapk
@@ -37,4 +38,5 @@ KPM 的 Kindle 搜索框会丢弃带 `.` 的参数，`;kpm add-repo <URL>` 无�
 ;kpm install pwsh76
 ;kpm install qq
 ;kpm install starship
+;kpm install wine
 ```
