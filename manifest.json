@@ -197,14 +197,14 @@
     "qq": {
       "name": "GtkQQ",
       "author": "n3kok0",
-      "description": "Kindle 上的原生 QQ 客户端（GTK2 + GtkMzTheme：扫码登录、文字消息收发、未读与新消息提醒）",
+      "description": "Kindle 上的原生 QQ 客户端（GTK2 + GtkMzTheme：扫码登录、文字消息收发、聊天记录搜索）",
       "artifacts": [
         {
-          "url": "packages/qq/artifacts/qq_0.1.7_kindlehf.kpkg",
+          "url": "packages/qq/artifacts/qq_0.1.8_kindlehf.kpkg",
           "version": [
             0,
             1,
-            7
+            8
           ],
           "dependencies": [],
           "supported_platforms": [
